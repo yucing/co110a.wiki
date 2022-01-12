@@ -1,5 +1,6 @@
 ## xor3.v
 ![](https://github.com/yucing/co110a/blob/master/picture/xor3_2.png)
+
 ![](https://github.com/yucing/co110a/blob/master/picture/xor3.png)
 ```md
 製作真質表
