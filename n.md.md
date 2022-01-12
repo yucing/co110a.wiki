@@ -39,6 +39,9 @@
 ![](https://github.com/yucing/co110a/blob/master/picture/f.png)
 
 ## 鏈波進位加法器
+1. 前面的計算完後，下一個才可進行運算
+2. 計算 N 位元處理器，就須 N 個全加法器
+![](https://github.com/yucing/co110a/blob/master/picture/c.png)
 
 # 快取管線多核心
 
