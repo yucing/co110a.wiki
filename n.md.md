@@ -51,6 +51,11 @@
 2. 由上圖可看出，最長的閘延遲時間為 (2*4+1)T
 3. 歸納出假設有 N 個全加器，總延遲時間為 (2*N+1)T
 
+## 前瞻進位加法器
+![](https://github.com/yucing/co110a/blob/master/picture/c_3.png)
+![](https://github.com/yucing/co110a/blob/master/picture/c_4.png)
+![](https://github.com/yucing/co110a/blob/master/picture/c_5.png)
+
 # 快取管線多核心
 
 <hr/>
@@ -60,3 +65,4 @@
 2. [乘法器](https://www.newton.com.tw/wiki/%E4%B9%98%E6%B3%95%E5%99%A8)
 3. [乘法器](https://ithelp.ithome.com.tw/articles/10160710?sc=rss.iron)
 4. [鏈波進位加法器](https://ithelp.ithome.com.tw/articles/10160337?sc=rss.iron)
+5. [前瞻進位加法器](https://ithelp.ithome.com.tw/articles/10160513?sc=rss.iron)
