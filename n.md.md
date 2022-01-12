@@ -58,8 +58,6 @@
 ![](https://github.com/yucing/co110a/blob/master/picture/c_4.png)
 ![](https://github.com/yucing/co110a/blob/master/picture/c_5.png)
 
-# 快取管線多核心
-
 <hr/>
 
 # 參考資料
