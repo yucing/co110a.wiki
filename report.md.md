@@ -36,5 +36,5 @@
 # 快取管線多核心
 
 # 參考資料
-1.
+1. [陳鍾誠老師](https://www.slideshare.net/ccckmit/ss-85466673)
 2. [乘法器](https://www.newton.com.tw/wiki/%E4%B9%98%E6%B3%95%E5%99%A8)
