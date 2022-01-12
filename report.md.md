@@ -7,7 +7,11 @@
 # nand2tetris
 ```md
 1. nand2tetris 所使用的CPU為HackCPU
-2. nand2tetris 的 Memory 是由一堆 Register 及 control unit 組成
-> > ->
+2. HackCPU速度上的缺點 :
+      (1.) nand2tetris 的 Memory 是由一堆 Register 及 control unit 組成
+               -> 記憶體皆由 Register 組成 -> 價格昂貴
+               -> 將記憶體換成價格較低的DRAM -> 速度下降
+      (2.) 缺乏 「乘法」 及 「除法」 的硬體電路
+      (3.) 沒有 「浮點數」 的硬體電路
 ```
 # RISC-V
