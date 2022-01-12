@@ -52,6 +52,8 @@
 3. 歸納出假設有 N 個全加器，總延遲時間為 (2*N+1)T
 
 ## 前瞻進位加法器
+1. 所有的數值皆是運算一開始就可以得到的數值
+2. 不需依賴前面的運算結果就能運算
 ![](https://github.com/yucing/co110a/blob/master/picture/c_3.png)
 ![](https://github.com/yucing/co110a/blob/master/picture/c_4.png)
 ![](https://github.com/yucing/co110a/blob/master/picture/c_5.png)
