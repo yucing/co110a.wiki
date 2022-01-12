@@ -15,6 +15,11 @@ CHIP Not {
     Nand(a=in, b=in, out=out);
 }
 ```
+```
+|  in   |  out  |
+|   0   |   1   |
+|   1   |   0   |
+```
 
 ![](https://github.com/yucing/co110a/blob/master/picture/Not.png)
 
