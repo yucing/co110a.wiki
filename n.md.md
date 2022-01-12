@@ -45,6 +45,12 @@
 2. 計算 N 位元處理器，就須 N 個全加法器
 ![](https://github.com/yucing/co110a/blob/master/picture/c.png)
 
+## 鏈波進位加法器延遲
+![](https://github.com/yucing/co110a/blob/master/picture/c_2.png)
+1. 設每個閘延遲時間為 T
+2. 由上圖可看出，最長的閘延遲時間為 (2*4+1)T
+3. 歸納出假設有 N 個全加器，總延遲時間為 (2*N+1)T
+
 # 快取管線多核心
 
 <hr/>
