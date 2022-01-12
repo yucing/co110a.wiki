@@ -45,6 +45,14 @@ CHIP And {
 
 ![](https://github.com/yucing/co110a/blob/master/picture/And.png)
 
+```
+|   a   |   b   |  out  |
+|   0   |   0   |   0   |
+|   0   |   1   |   0   |
+|   1   |   0   |   0   |
+|   1   |   1   |   1   |
+```
+
 ## Or
 ```hdl
  /**
@@ -67,6 +75,13 @@ CHIP Or {
 ```
 
 ![](https://github.com/yucing/co110a/blob/master/picture/Or.png)
+```
+|   a   |   b   |  out  |
+|   0   |   0   |   0   |
+|   0   |   1   |   1   |
+|   1   |   0   |   1   |
+|   1   |   1   |   1   |
+```
 
 ## Xor
 ```hdl
@@ -91,6 +106,14 @@ CHIP Xor {
 
 ![](https://github.com/yucing/co110a/blob/master/picture/Xor.png)
 
+```
+|   a   |   b   |  out  |
+|   0   |   0   |   0   |
+|   0   |   1   |   1   |
+|   1   |   0   |   1   |
+|   1   |   1   |   0   |
+```
+
 ## Mux
 ```hdl
 /** 
@@ -114,6 +137,18 @@ CHIP Mux {
 
 ![](https://github.com/yucing/co110a/blob/master/picture/Mux.png)
 
+```
+|   a   |   b   |  sel  |  out  |
+|   0   |   0   |   0   |   0   |
+|   0   |   0   |   1   |   0   |
+|   0   |   1   |   0   |   0   |
+|   0   |   1   |   1   |   1   |
+|   1   |   0   |   0   |   1   |
+|   1   |   0   |   1   |   0   |
+|   1   |   1   |   0   |   1   |
+|   1   |   1   |   1   |   1   |
+```
+
 ## Dmux
 ```hdl
 /**
@@ -136,4 +171,10 @@ CHIP DMux {
 
 ![](https://github.com/yucing/co110a/blob/master/picture/Dmux.png)
 
-
+```
+|  in   |  sel  |   a   |   b   |
+|   0   |   0   |   0   |   0   |
+|   0   |   1   |   0   |   0   |
+|   1   |   0   |   1   |   0   |
+|   1   |   1   |   0   |   1   |
+```
