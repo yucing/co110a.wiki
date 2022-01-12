@@ -5,4 +5,6 @@
 
 3. 0 跟 1 的運算，都可由 And / Or / Not 閘來達成
 
+# 快取管線多核心
+
 # [nand2tetris](n.md)
