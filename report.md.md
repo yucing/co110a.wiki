@@ -23,7 +23,9 @@
 
                -> 兩者需使用組合語言來代替計算 -> 速度變慢
 
-      (4.) ALU 使用的是「**鏈波進位加法器**」 -> 速度太慢
+      (4.) ALU 使用的是「**鏈波進位加法器**」 
+               -> N 位元處理器，就必須串接 N 個全加器
+               -> 前一個運算完後，才會傳給下一個，因此需經過 N 層才可完成 -> 速度太慢
 
 3. 改變 HackCPU 速度的缺點 :
 
@@ -40,7 +42,8 @@
 ![](https://github.com/yucing/co110a/blob/master/picture/a.png)
 ![](https://github.com/yucing/co110a/blob/master/picture/m.png)
 
-## 
+## 浮點數乘法
+![](https://github.com/yucing/co110a/blob/master/picture/f.png)
 # RISC-V
 
 # 快取管線多核心
