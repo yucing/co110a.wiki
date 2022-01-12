@@ -1,6 +1,4 @@
 # 第三週習題
-## 圖片繪製軟體
-[圖片繪製軟體](https://www.block.tw/bce/)
 ## HalfAdder
 ```hdl
 CHIP HalfAdder {
