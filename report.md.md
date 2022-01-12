@@ -11,7 +11,7 @@
 
 2. HackCPU 速度上的缺點 :
 
-> (1.) nand2tetris 的 Memory 是由一堆 Register 及 control unit 組成
+      (1.) nand2tetris 的 Memory 是由一堆 Register 及 control unit 組成
 
          -> 記憶體皆由 Register 組成 -> 價格昂貴
 
