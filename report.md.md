@@ -5,7 +5,6 @@
 3. 0 跟 1 的運算，都可由 And Or Not 閘來達成
 ```
 # nand2tetris
-```md
 1. nand2tetris 所使用的 CPU 為 HackCPU
 2. HackCPU 速度上的缺點 :
       (1.) nand2tetris 的 Memory 是由一堆 Register 及 control unit 組成
@@ -17,7 +16,6 @@
 3. 改變 HackCPU 速度的缺點 :
       (1.) 加入 乘法/除法器電路
       (2.) 加入浮點數電路
-```
 ## 乘法
 
 # RISC-V
