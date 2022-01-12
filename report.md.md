@@ -46,7 +46,8 @@
 
 ## 浮點數乘法
 ![](https://github.com/yucing/co110a/blob/master/picture/f.png)
-# RISC-V
+
+## 鏈波進位加法器
 
 # 快取管線多核心
 
@@ -54,3 +55,4 @@
 1. [陳鍾誠老師](https://www.slideshare.net/ccckmit/ss-85466673)
 2. [乘法器](https://www.newton.com.tw/wiki/%E4%B9%98%E6%B3%95%E5%99%A8)
 3. [乘法器](https://ithelp.ithome.com.tw/articles/10160710?sc=rss.iron)
+4. [鏈波進位加法器](https://ithelp.ithome.com.tw/articles/10160337?sc=rss.iron)
