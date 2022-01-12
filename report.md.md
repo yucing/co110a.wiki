@@ -33,7 +33,8 @@
 1. 基礎為加法器結構
 2. 乘法器的模型是基於 「**移位**」和「**加法**」的運算
 3. 2 個 N 位元整數的乘法，需 N-1 個加法運算及移位運算
-
+![](https://github.com/yucing/co110a/blob/master/picture/a.png)
+![](https://github.com/yucing/co110a/blob/master/picture/m.png)
 # RISC-V
 
 # 快取管線多核心
