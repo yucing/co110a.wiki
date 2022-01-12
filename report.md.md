@@ -23,11 +23,15 @@
 
                -> 兩者需使用組合語言來代替計算 -> 速度變慢
 
-3. 改變 HackCPU 速度的缺點 :
+3. ALU 鏈波進位加法器 -> 速度太慢
+
+4. 改變 HackCPU 速度的缺點 :
 
       (1.) 加入 **乘法** / **除法** 器電路
 
       (2.) 加入 **浮點數** 電路
+
+      (3.) 將 鏈波進位加法器 換成 「**前瞻進位加法器**」
 
 ## 硬體乘法器
 1. 基礎為加法器結構
@@ -35,6 +39,8 @@
 3. 2 個 N 位元整數的乘法，需 N-1 個加法運算及移位運算
 ![](https://github.com/yucing/co110a/blob/master/picture/a.png)
 ![](https://github.com/yucing/co110a/blob/master/picture/m.png)
+
+## 
 # RISC-V
 
 # 快取管線多核心
