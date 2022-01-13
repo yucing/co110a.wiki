@@ -68,7 +68,7 @@
 <hr/>
 
 # 多核心
-1. 在單個計算元件中加入兩個或以上的獨立實體中央處理單元
+1. 在單個計算元件中加入兩個或以上的獨立實體中央處理單元(core)
 2. 這些核心可以獨立執行程式指令
 3. 近看像哈佛，遠看像逢紐曼
 3. 優點 : 
@@ -82,6 +82,21 @@
 
 ![](https://github.com/yucing/co110a/blob/master/picture/core2.png)
 ![](https://github.com/yucing/co110a/blob/master/picture/core.png)
+
+<hr/>
+
+# GPU
+1. 具有上百個 「**ALU**」
+
+![](https://github.com/yucing/co110a/blob/master/picture/GPU.png)
+
+## 多核心 v.s GPU
+1. 兩者皆是用來加速的 
+2. 差異 : 
+     * GPU 的 擷取/解碼，都是使用一樣的
+     * 多核心則是全都是不一樣的
+
+![](https://github.com/yucing/co110a/blob/master/picture/GPU_2.png)
 
 <hr/>
 
