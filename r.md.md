@@ -22,3 +22,4 @@
 1. [RISC-V](https://zh.wikipedia.org/wiki/RISC-V)
 2. [RISC-V](https://www.bnext.com.tw/article/65285/semiconductor-ai-arm-risc-v)
 3. [RISC-V](https://weikaiwei.com/riscv/riscv-1/)
+4. [RISC](https://www.techbang.com/posts/10678-fully-understand-arm-processors-cisc-and-risc-are-what-history-structure-a-see-through-the-computer-96-issues-cover-story-the-king)
