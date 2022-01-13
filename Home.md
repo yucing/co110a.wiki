@@ -2,4 +2,6 @@
 
 [report](report.md)
 
+[小作業](hw.md)
+
 [notebook](notebook.md)
