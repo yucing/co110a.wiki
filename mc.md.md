@@ -38,7 +38,7 @@
 
 # 管線pipeline
 ## 傳統處理器結構
-![](https://github.com/yucing/co110a/blob/master/picture/R_3.png)
+![](https://github.com/yucing/co110a/blob/master/picture/MC.png)
 1. 運作:
      * 虛線將 CPU 分為5個部分
      * 單一時間，僅有一個部分運作
@@ -46,11 +46,11 @@
      * 每次只有一個部份再執行程式，其餘部分處於沒事的狀態 -> 浪費時間
      * 我們希望 CPU 的5個部分同時執行不同動作
      * 電子的流動沒有區分
-![](https://github.com/yucing/co110a/blob/master/picture/MC.png)
+![](https://github.com/yucing/co110a/blob/master/picture/MC_2.png)
 3. 解決 : 
      * 將 CPU 用 **牆** 分隔出來
      * **牆** -> 暫存器
-![](https://github.com/yucing/co110a/blob/master/picture/MC_2.png)
+![](https://github.com/yucing/co110a/blob/master/picture/MC_3.png)
 4. 所以 : 
      * 5個部分不會互相干擾
      * 可同時進行不同動作
