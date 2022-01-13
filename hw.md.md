@@ -43,15 +43,15 @@ void sp(int n)
     {
         int t = n % 10;
         char ch = t+12592;
-        str[0] = ch;
+        str[i] = ch;
         i++;
         n/=10;
     }
     for(int j=0 ;j<i/2; j++)
     {
         char temp = str[j];
-        str[j]=str[strlen(str)-1];
-        str[strlen(str)-1]=temp;
+        str[j]=str[i-1-j];
+        str[i-j-1]=temp;
     }
     str[i] ='\0';
     printf("%s",str);
