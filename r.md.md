@@ -3,8 +3,7 @@
 2. 開放性的架構 -> 使開發人員能自由、靈活用它來進行產品設計
 
 # RISC-V v.s Arm
-總類 | RISC-V | Arm
--------------------
+![](https://github.com/yucing/co110a/blob/master/picture/RISC.png)
 
 # 資料來源
 1. [RISC-V](https://zh.wikipedia.org/wiki/RISC-V)
