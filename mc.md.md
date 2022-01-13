@@ -45,11 +45,12 @@
 2. 問題 :
      * 每次只有一個部份再執行程式，其餘部分處於沒事的狀態 -> 浪費時間
      * 我們希望 CPU 的5個部分同時執行不同動作
-     * 電子的流動沒有區分 -> 用某種**牆**將電子區分出來
+     * 電子的流動沒有區分
+![](https://github.com/yucing/co110a/blob/master/picture/MC.png)
+3. 解決 : 
+     * 將 CPU 用 **牆** 分隔出來
      * **牆** -> 暫存器
-3. 解決 :
-     * 
-
+![](https://github.com/yucing/co110a/blob/master/picture/MC_2.png)
 <hr/>
 
 # 多核心
