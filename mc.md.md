@@ -68,6 +68,20 @@
 <hr/>
 
 # 多核心
+1. 在單個計算元件中加入兩個或以上的獨立實體中央處理單元
+2. 這些核心可以獨立執行程式指令
+3. 近看像哈佛，遠看像逢紐曼
+3. 優點 : 
+     * 控制邏輯簡單
+     * 擴充性好
+     * 功耗低
+     * 通訊延遲低
+4. 缺點 : 
+     * 應用程式若不支援多核心處理，就無法發揮優勢
+     * 記憶體共用，速度通常無法達到 4 倍
+
+![](https://github.com/yucing/co110a/blob/master/picture/core2.png)
+![](https://github.com/yucing/co110a/blob/master/picture/core.png)
 
 <hr/>
 
@@ -77,3 +91,4 @@
 3. [RAM](https://kknews.cc/zh-tw/digital/2523pee.html)
 4. [DRAM](https://zh.wikipedia.org/wiki/%E5%8A%A8%E6%80%81%E9%9A%8F%E6%9C%BA%E5%AD%98%E5%8F%96%E5%AD%98%E5%82%A8%E5%99%A8)
 5. [SRAM](https://zh.wikipedia.org/wiki/%E9%9D%99%E6%80%81%E9%9A%8F%E6%9C%BA%E5%AD%98%E5%8F%96%E5%AD%98%E5%82%A8%E5%99%A8)
+6. [多核心](https://zh.wikipedia.org/wiki/%E5%A4%9A%E6%A0%B8%E5%BF%83%E8%99%95%E7%90%86%E5%99%A8)
