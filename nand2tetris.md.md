@@ -1,5 +1,7 @@
 [圖片繪製軟體](https://www.block.tw/bce/)
 
+以下程式碼皆為原創
+
 [week1](week1.md)
 
 [week2](week2.md)
