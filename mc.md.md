@@ -70,7 +70,7 @@
 # 多核心
 1. 在單個計算元件中加入兩個或以上的獨立實體中央處理單元(core)
 2. 這些核心可以獨立執行程式指令
-3. 近看像哈佛，遠看像逢紐曼
+3. 近看像哈佛，遠看像逢紐曼 -> 現在大部分電腦皆為哈佛及佛紐曼的混合
 3. 優點 : 
      * 控制邏輯簡單
      * 擴充性好
@@ -87,6 +87,8 @@
 
 # GPU
 1. 具有上百個 「**ALU**」
+2. 為了顯示而誕生
+3. GPU 的平行也會被跳躍影響
 
 ![](https://github.com/yucing/co110a/blob/master/picture/GPU.png)
 
@@ -97,6 +99,15 @@
      * 多核心則是全都是不一樣的
 
 ![](https://github.com/yucing/co110a/blob/master/picture/GPU_2.png)
+
+## 現在電腦架構
+1. CPU 與 GPU 合併
+
+![](https://github.com/yucing/co110a/blob/master/picture/GPU_3.png)
+
+2. GPU 裡不只一個core
+
+![](https://github.com/yucing/co110a/blob/master/picture/GPU_4.png)
 
 <hr/>
 
