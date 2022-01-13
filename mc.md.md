@@ -44,7 +44,7 @@
 
 <hr/>
 
-# 參考資料
+# 資料來源
 1. [陳鍾誠老師](https://www.slideshare.net/ccckmit/ss-85466673)
 2. [RAM](http://www.csie.ntnu.edu.tw/~violet/edu92-1/RAM.htm)
 3. [RAM](https://kknews.cc/zh-tw/digital/2523pee.html)
