@@ -1,3 +1,10 @@
+# Computer
+1. 資料由 0 跟 1 組成
+
+2. 運算透過 0 跟 1 所形成
+
+3. 0 跟 1 的運算，都可由 And / Or / Not 閘來達成
+
 # 快取
 ## 記憶體階層
 ![](https://github.com/yucing/co110a/blob/master/picture/R.png)
