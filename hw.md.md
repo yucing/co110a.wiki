@@ -1,7 +1,7 @@
 # ALU 一條等式
 ![](https://github.com/yucing/co110a/blob/master/picture/AB.png)
 
-# memcopy()
+# memcpy()
 ```c
 // 將source傳到dest
 // strcopy 宣告，參考 C語言教學手冊
