@@ -1,6 +1,7 @@
 # RISC-V
 1. 為一種開源指令集
 2. 開放性的架構 -> 使開發人員能自由、靈活用它來進行產品設計
+3. 低耗能 ->　使其可運用於 IoT、5G 等重視低功率應用
 
 # RISC-V v.s Arm
 ![](https://github.com/yucing/co110a/blob/master/picture/RISC.png)
