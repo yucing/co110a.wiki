@@ -9,10 +9,14 @@
 3. 需週期性的充電
 
 ### SRAM
+1. 靜態隨機存取記憶體
+2. 隨時保持充電，裡面的資料可以恆常保存
+
 # 管線
 # 多核心
 # 參考資料
-1. 
-1. [RAM](http://www.csie.ntnu.edu.tw/~violet/edu92-1/RAM.htm)
-2. [DRAM](https://zh.wikipedia.org/wiki/%E5%8A%A8%E6%80%81%E9%9A%8F%E6%9C%BA%E5%AD%98%E5%8F%96%E5%AD%98%E5%82%A8%E5%99%A8)
-3. [SRAM](https://zh.wikipedia.org/wiki/%E9%9D%99%E6%80%81%E9%9A%8F%E6%9C%BA%E5%AD%98%E5%8F%96%E5%AD%98%E5%82%A8%E5%99%A8)
+1. [陳鍾誠老師](https://www.slideshare.net/ccckmit/ss-85466673)
+2. [RAM](http://www.csie.ntnu.edu.tw/~violet/edu92-1/RAM.htm)
+3. [RAM](https://kknews.cc/zh-tw/digital/2523pee.html)
+4. [DRAM](https://zh.wikipedia.org/wiki/%E5%8A%A8%E6%80%81%E9%9A%8F%E6%9C%BA%E5%AD%98%E5%8F%96%E5%AD%98%E5%82%A8%E5%99%A8)
+5. [SRAM](https://zh.wikipedia.org/wiki/%E9%9D%99%E6%80%81%E9%9A%8F%E6%9C%BA%E5%AD%98%E5%8F%96%E5%AD%98%E5%82%A8%E5%99%A8)
