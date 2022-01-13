@@ -9,7 +9,7 @@
 #include<stdio.h>
 #include<string.h>
 
-void strcopy(char *dest,const char *source,size_t size)
+void strcopy(char *dest, const char *source, size_t size)
 {
     char *s = (char*)source; // 取得 source 的位址，將 指標s 指向 source
     char *d = (char*)dest; // 取得 dest 的位址，將 指標d 指向 dest
