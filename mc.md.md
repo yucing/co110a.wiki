@@ -32,7 +32,13 @@
 <hr/>
 
 # 管線
+
+<hr/>
+
 # 多核心
+
+<hr/>
+
 # 參考資料
 1. [陳鍾誠老師](https://www.slideshare.net/ccckmit/ss-85466673)
 2. [RAM](http://www.csie.ntnu.edu.tw/~violet/edu92-1/RAM.htm)
