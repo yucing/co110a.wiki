@@ -51,6 +51,9 @@
      * 將 CPU 用 **牆** 分隔出來
      * **牆** -> 暫存器
 ![](https://github.com/yucing/co110a/blob/master/picture/MC_2.png)
+4. 所以 : 
+     * 5個部分不會互相干擾
+     * 可同時進行不同動作
 <hr/>
 
 # 多核心
