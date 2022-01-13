@@ -37,8 +37,13 @@
 ![](https://github.com/yucing/co110a/blob/master/picture/a.png)
 ![](https://github.com/yucing/co110a/blob/master/picture/m.png)
 
-## 浮點數乘法
+## 浮點數乘加法
 ![](https://github.com/yucing/co110a/blob/master/picture/f.png)
+
+1. 加法需根據**指數移位並對齊**的動作，乘法不用，因此浮點數的乘法比加法簡單
+
+![](https://github.com/yucing/co110a/blob/master/picture/float.png)
+![](https://github.com/yucing/co110a/blob/master/picture/float_2.png)
 
 ## 鏈波進位加法器
 1. 前面的計算完後，下一個才可進行運算
