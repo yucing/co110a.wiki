@@ -1,6 +1,6 @@
-[圖片繪製軟體](https://www.block.tw/bce/)
+**以下程式碼皆為原創**
 
-以下程式碼皆為原創
+[圖片繪製軟體](https://www.block.tw/bce/)
 
 [week1](week1.md)
 
