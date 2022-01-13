@@ -5,6 +5,9 @@
 # RISC-V v.s Arm
 ![](https://github.com/yucing/co110a/blob/master/picture/RISC.png)
 
+* Arm 在軟硬體開發、IP、開發套件、偵錯工具等環節，都比 RISC-V 略勝一籌
+* Arm 應用生態系相對完整
+
 # 資料來源
 1. [RISC-V](https://zh.wikipedia.org/wiki/RISC-V)
 5. [RISC-V](https://www.bnext.com.tw/article/65285/semiconductor-ai-arm-risc-v)
