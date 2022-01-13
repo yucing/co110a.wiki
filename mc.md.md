@@ -17,6 +17,8 @@
 4. 運用 :
      * 內存條
 
+![](https://github.com/yucing/co110a/blob/master/picture/R_2.png)
+
 ### SRAM
 1. 介紹 :
      * 靜態隨機存取記憶體
@@ -29,6 +31,8 @@
      * 速度較快
 4. 運用 :
      * 高速緩存
+
+![](https://github.com/yucing/co110a/blob/master/picture/R_3.png)
 
 <hr/>
 
